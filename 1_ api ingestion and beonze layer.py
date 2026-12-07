@@ -18,8 +18,8 @@ base_path="/Volumes/workspace/default/cricket_api_project"
 # COMMAND ----------
 
 # DBTITLE 1,calling cricket api
-API_KEY="ab40ab2d-3b30-4d2f-ad0c-c9312481c33a"
-api_url=f"https://api.cricapi.com/v1/countries?apikey={API_KEY}&offset=0"
+api_key="ab40ab2d-3b30-4d2f-ad0c-c9312481c33a"
+api_url = f"https://api.cricapi.com/v1/currentMatches?apikey={api_key}&offset=0"
 response= requests.get(api_url)
 response.raise_for_status()#raising error
 
